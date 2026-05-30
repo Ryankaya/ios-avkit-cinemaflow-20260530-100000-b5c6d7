@@ -1,0 +1,410 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1007D891A21FB736C171294C /* QueueViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32E2F2E1D1B7D0759817936 /* QueueViewModel.swift */; };
+		285274C665B1BE742500FA20 /* LibraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BBB2C81701B1104BC6FF84 /* LibraryViewModel.swift */; };
+		2D726C7FB3F57537A1413B90 /* Chapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071695BFCDB5806F47BB5EFF /* Chapter.swift */; };
+		35C6643FCD604719B3CA5ADC /* VideoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EC3CCA9CEC08C52413CB971 /* VideoCardView.swift */; };
+		4BBABFE40A5757DC9FF68788 /* PlaybackProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A312AAE42C188CC6C83CD3B3 /* PlaybackProgressView.swift */; };
+		4C62224BB6AA8DD2C43B8C8F /* AVPlayerViewControllerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8581722E41BB7C5D45B80ED /* AVPlayerViewControllerRepresentable.swift */; };
+		4F457BC916D5907866F04538 /* PlaybackPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45677CF0AEEFCDC3133CE73A /* PlaybackPreferences.swift */; };
+		84689C9BD238CE3498DB972F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 865988EE62F2B9B9B0B9D84A /* SettingsView.swift */; };
+		AA6ECD13D267A1A4DA1D9B44 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C8F4022E236327F0372EE8B /* LibraryView.swift */; };
+		B5F2E8297583A8AF18E0DC6F /* CinemaFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62C60A6350BD98F307FA1994 /* CinemaFlowApp.swift */; };
+		B700501CBB74E57B8B3A2F0E /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7678A6F730A41C289EB2624E /* PlayerView.swift */; };
+		B8C9ACEC9AFC30CC6F35CEB7 /* VideoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = E49C0EC1DC9E2E4A65544EC4 /* VideoItem.swift */; };
+		BA28ACA33C66AF862F5FC629 /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42357022CC01562531A02AD6 /* PlayerViewModel.swift */; };
+		C6084576303A87DCBD31619E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 765F16C0DA65F3A7FC9D6402 /* Assets.xcassets */; };
+		CA105BB9CAF7EA3112F6E58B /* AirPlayButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1666AF9401C68D7808AA962 /* AirPlayButton.swift */; };
+		D479AD201220203509F2CE19 /* ChapterListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAA5ABE2F67CF616CB188AE9 /* ChapterListView.swift */; };
+		DBBBB1E8F06F489AA9199700 /* QueueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92D0000A73AA5B328983065 /* QueueView.swift */; };
+		EBF7D2BACC046460AB01CE18 /* TrackPickerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F94456EFB111439C712FE480 /* TrackPickerSheet.swift */; };
+		F2CE4C254210E1325C8EF163 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F20A2C915274B34E4355AE0 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		071695BFCDB5806F47BB5EFF /* Chapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chapter.swift; sourceTree = "<group>"; };
+		1C8F4022E236327F0372EE8B /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		20D4C571DE1CABB75697D6CE /* CinemaFlow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CinemaFlow.entitlements; sourceTree = "<group>"; };
+		2F20A2C915274B34E4355AE0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		42357022CC01562531A02AD6 /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		45677CF0AEEFCDC3133CE73A /* PlaybackPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackPreferences.swift; sourceTree = "<group>"; };
+		62C60A6350BD98F307FA1994 /* CinemaFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaFlowApp.swift; sourceTree = "<group>"; };
+		765F16C0DA65F3A7FC9D6402 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7678A6F730A41C289EB2624E /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		7EC3CCA9CEC08C52413CB971 /* VideoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoCardView.swift; sourceTree = "<group>"; };
+		865988EE62F2B9B9B0B9D84A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9F57BE8511AE62D9A770C98A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A312AAE42C188CC6C83CD3B3 /* PlaybackProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackProgressView.swift; sourceTree = "<group>"; };
+		BBD67B238D862D463204AB1B /* CinemaFlow.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CinemaFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C1666AF9401C68D7808AA962 /* AirPlayButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AirPlayButton.swift; sourceTree = "<group>"; };
+		C8BBB2C81701B1104BC6FF84 /* LibraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViewModel.swift; sourceTree = "<group>"; };
+		CAA5ABE2F67CF616CB188AE9 /* ChapterListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChapterListView.swift; sourceTree = "<group>"; };
+		D32E2F2E1D1B7D0759817936 /* QueueViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueViewModel.swift; sourceTree = "<group>"; };
+		D8581722E41BB7C5D45B80ED /* AVPlayerViewControllerRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPlayerViewControllerRepresentable.swift; sourceTree = "<group>"; };
+		E49C0EC1DC9E2E4A65544EC4 /* VideoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoItem.swift; sourceTree = "<group>"; };
+		F92D0000A73AA5B328983065 /* QueueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QueueView.swift; sourceTree = "<group>"; };
+		F94456EFB111439C712FE480 /* TrackPickerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackPickerSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		11AF50DE5085C7761A5AACD1 /* CinemaFlow */ = {
+			isa = PBXGroup;
+			children = (
+				765F16C0DA65F3A7FC9D6402 /* Assets.xcassets */,
+				20D4C571DE1CABB75697D6CE /* CinemaFlow.entitlements */,
+				62C60A6350BD98F307FA1994 /* CinemaFlowApp.swift */,
+				2F20A2C915274B34E4355AE0 /* ContentView.swift */,
+				9F57BE8511AE62D9A770C98A /* Info.plist */,
+				9CB4938026E93C3AAD610771 /* Models */,
+				C6052667AB4C6DF283E77A5C /* ViewModels */,
+				E797B8930E28DCA4D836A025 /* Views */,
+			);
+			path = CinemaFlow;
+			sourceTree = "<group>";
+		};
+		3CEED47E23F4216682A34274 = {
+			isa = PBXGroup;
+			children = (
+				11AF50DE5085C7761A5AACD1 /* CinemaFlow */,
+				6E587CA4A70E5D4D99431A3C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6E587CA4A70E5D4D99431A3C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BBD67B238D862D463204AB1B /* CinemaFlow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9CB4938026E93C3AAD610771 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				071695BFCDB5806F47BB5EFF /* Chapter.swift */,
+				45677CF0AEEFCDC3133CE73A /* PlaybackPreferences.swift */,
+				E49C0EC1DC9E2E4A65544EC4 /* VideoItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C54834CE658BD517F117ECCC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				C1666AF9401C68D7808AA962 /* AirPlayButton.swift */,
+				D8581722E41BB7C5D45B80ED /* AVPlayerViewControllerRepresentable.swift */,
+				CAA5ABE2F67CF616CB188AE9 /* ChapterListView.swift */,
+				A312AAE42C188CC6C83CD3B3 /* PlaybackProgressView.swift */,
+				F94456EFB111439C712FE480 /* TrackPickerSheet.swift */,
+				7EC3CCA9CEC08C52413CB971 /* VideoCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		C6052667AB4C6DF283E77A5C /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C8BBB2C81701B1104BC6FF84 /* LibraryViewModel.swift */,
+				42357022CC01562531A02AD6 /* PlayerViewModel.swift */,
+				D32E2F2E1D1B7D0759817936 /* QueueViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		E797B8930E28DCA4D836A025 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1C8F4022E236327F0372EE8B /* LibraryView.swift */,
+				7678A6F730A41C289EB2624E /* PlayerView.swift */,
+				F92D0000A73AA5B328983065 /* QueueView.swift */,
+				865988EE62F2B9B9B0B9D84A /* SettingsView.swift */,
+				C54834CE658BD517F117ECCC /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6D88F756C788C0E418D7FA8A /* CinemaFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F64FF5041C0CC2473198BD0 /* Build configuration list for PBXNativeTarget "CinemaFlow" */;
+			buildPhases = (
+				9BB7DFEDB14BB0A061D8FD94 /* Sources */,
+				2C1F3E85595AC0865EB3835A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CinemaFlow;
+			packageProductDependencies = (
+			);
+			productName = CinemaFlow;
+			productReference = BBD67B238D862D463204AB1B /* CinemaFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		894DED6E140EEECD9A05DBE6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6D88F756C788C0E418D7FA8A = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = A66338E13D490D5B74D91A88 /* Build configuration list for PBXProject "CinemaFlow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3CEED47E23F4216682A34274;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6D88F756C788C0E418D7FA8A /* CinemaFlow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2C1F3E85595AC0865EB3835A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C6084576303A87DCBD31619E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9BB7DFEDB14BB0A061D8FD94 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C62224BB6AA8DD2C43B8C8F /* AVPlayerViewControllerRepresentable.swift in Sources */,
+				CA105BB9CAF7EA3112F6E58B /* AirPlayButton.swift in Sources */,
+				2D726C7FB3F57537A1413B90 /* Chapter.swift in Sources */,
+				D479AD201220203509F2CE19 /* ChapterListView.swift in Sources */,
+				B5F2E8297583A8AF18E0DC6F /* CinemaFlowApp.swift in Sources */,
+				F2CE4C254210E1325C8EF163 /* ContentView.swift in Sources */,
+				AA6ECD13D267A1A4DA1D9B44 /* LibraryView.swift in Sources */,
+				285274C665B1BE742500FA20 /* LibraryViewModel.swift in Sources */,
+				4F457BC916D5907866F04538 /* PlaybackPreferences.swift in Sources */,
+				4BBABFE40A5757DC9FF68788 /* PlaybackProgressView.swift in Sources */,
+				B700501CBB74E57B8B3A2F0E /* PlayerView.swift in Sources */,
+				BA28ACA33C66AF862F5FC629 /* PlayerViewModel.swift in Sources */,
+				DBBBB1E8F06F489AA9199700 /* QueueView.swift in Sources */,
+				1007D891A21FB736C171294C /* QueueViewModel.swift in Sources */,
+				84689C9BD238CE3498DB972F /* SettingsView.swift in Sources */,
+				EBF7D2BACC046460AB01CE18 /* TrackPickerSheet.swift in Sources */,
+				35C6643FCD604719B3CA5ADC /* VideoCardView.swift in Sources */,
+				B8C9ACEC9AFC30CC6F35CEB7 /* VideoItem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		07BDA2A9AC992205E23C5B70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CinemaFlow/CinemaFlow.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = CinemaFlow/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.cinemaflow;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3395FF17A1EBA467E56DB9EF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CinemaFlow/CinemaFlow.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = CinemaFlow/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.cinemaflow;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DEDB8F3DA1E8CFCF76CE337C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F5128E5B41CAFEFAD37E98B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2F64FF5041C0CC2473198BD0 /* Build configuration list for PBXNativeTarget "CinemaFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07BDA2A9AC992205E23C5B70 /* Debug */,
+				3395FF17A1EBA467E56DB9EF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A66338E13D490D5B74D91A88 /* Build configuration list for PBXProject "CinemaFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5128E5B41CAFEFAD37E98B7 /* Debug */,
+				DEDB8F3DA1E8CFCF76CE337C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 894DED6E140EEECD9A05DBE6 /* Project object */;
+}
